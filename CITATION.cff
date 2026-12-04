@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this repository, please cite the review."
-title: "Computational Interpretation of Gain- and Loss-of-Function Mutations: A Systematic Survey"
+title: "Predicting the direction of variant effect: a systematic review of gain- and loss-of-function classifiers"
 authors:
   - family-names: "Bıyık"
     given-names: "Duygu Buket"
