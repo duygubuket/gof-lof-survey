@@ -1,4 +1,4 @@
-# Computational interpretation of gain- and loss-of-function mutations: a systematic survey
+# Predicting the direction of variant effect: a systematic review of gain- and loss-of-function classifiers
 
 Data and code for the review *Computational Interpretation of Gain- and Loss-of-Function Mutations: A Systematic Survey* (D. B. Bıyık and A. Çakmak, submitted to *Briefings in Bioinformatics*).
 
