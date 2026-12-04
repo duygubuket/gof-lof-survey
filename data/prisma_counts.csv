@@ -1,0 +1,15 @@
+stage,n
+records_identified_databases,198
+duplicates_removed,11
+records_screened,187
+records_excluded_title_abstract,127
+full_texts_assessed,60
+full_texts_excluded,47
+full_texts_excluded_general_pathogenicity_only,33
+full_texts_excluded_case_reports,14
+excluded_final_reassessment,2
+included_via_databases,11
+records_other_methods,16
+included_via_other_methods,16
+studies_included_total,27
+reports_of_included_studies,28

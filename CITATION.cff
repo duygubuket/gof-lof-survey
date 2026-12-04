@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite the review."
+title: "Computational Interpretation of Gain- and Loss-of-Function Mutations: A Systematic Survey"
+authors:
+  - family-names: "Bıyık"
+    given-names: "Duygu Buket"
+    affiliation: "Istanbul Technical University"
+  - family-names: "Çakmak"
+    given-names: "Ali"
+    affiliation: "Istanbul Technical University"
+    orcid: "https://orcid.org/0000-0002-1382-6130"
+date-released: 2026-12-04
+license: MIT

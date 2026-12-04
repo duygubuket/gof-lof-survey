@@ -1,0 +1,19 @@
+framework,bib_key,doi,category,color_key,dataset_size,reported_performance,performance_metric,n_features,is_infrastructure,label_dx,label_dy,value_source
+GoFCards,zhao,10.1093/nar/gkae1079,infrastructure,GoFCards,3161,0.85,AUC or accuracy,50,1,0,-13,compiled for manuscript Fig. 8
+LOFTEE,karczewski2020gnomad,10.1038/s41586-020-2308-7,infrastructure,LOFTEE,141456,0.95,AUC or accuracy,10,1,-40,4,compiled for manuscript Fig. 8
+LoFTK,loftk,10.1186/s13040-023-00321-5,infrastructure,LoFTK,141456,0.90,AUC or accuracy,8,1,36,0,compiled for manuscript Fig. 8
+Gerasimavicius,gerasimavicius2022,10.1038/s41467-022-31686-6,infrastructure,Gera,7980,0.72,AUC or accuracy,5,1,0,11,compiled for manuscript Fig. 8
+Jung,jung2015,10.1186/1472-6947-15-S1-S6,feature_based,Jung,1290,0.7223,accuracy,6,0,0,10,source paper
+MutPred-LOF,mutpred,10.1093/bioinformatics/btx272,feature_based,MutPred,131000,0.85,AUC,4270,0,-8,-17,source paper (dataset size compiled for Fig. 8)
+Bayrak,bayrak,10.1016/j.ajhg.2021.10.007,feature_based,Bayrak,11250,0.90,AUC or accuracy,1725,0,0,-15,compiled for manuscript Fig. 8
+LoGoFunc,stein2023genome,10.1186/s13073-023-01261-9,feature_based,LoGoFunc,15016,0.93,AUC or accuracy,474,0,0,13,compiled for manuscript Fig. 8
+VPatho,xie,10.1093/bib/bbac535,deep_learning,VPatho,147645,0.94,AUC or accuracy,503,0,40,0,source paper (performance compiled for Fig. 8)
+MissION,mission2025,10.1038/s10038-026-01484-9,deep_learning,MissION,1996,0.918,ROC-AUC,1280,0,0,14,source paper (J Hum Genet 2026)
+GLOF,glof2025,10.5753/sbsi_estendido.2025.246764,deep_learning,GLOF,200,0.88,AUC or accuracy,1280,0,32,0,compiled for manuscript Fig. 8
+Boßelmann,Bosselmann2023,10.1371/journal.pcbi.1010959,domain_specific,Boss,100,0.912,AU-ROC,100,0,30,10,source paper (dataset size compiled for Fig. 8)
+Hack SCN8A,hack2023scn8a,10.1212/NXG.0000000000200060,domain_specific,Hack,90,0.954,accuracy,5,0,0,9,source paper
+Badonyi,badonyi,10.1038/s41467-025-63234-3,infrastructure_survey,Badonyi,63700,0.89,AUC or accuracy,3,0,0,-11,compiled for manuscript Fig. 8
+Xie GRIN2B,xie2025grin2b,10.1186/s13023-025-04055-x,domain_specific,Xie,105,0.87,AUC or accuracy,5,0,0,-11,compiled for manuscript Fig. 8
+Wang TP53,wang,10.1158/2159-8290.CD-23-0402,domain_specific,Wang,61,0.80,AUC or accuracy,10,0,36,-9,compiled for manuscript Fig. 8
+GENTLY,gently2025,10.1016/j.ebiom.2026.106417,domain_specific,GENTLY,505,0.904,AU-ROC (midpoint of 0.862-0.946),50,0,0,-13,source paper (eBioMedicine 2026)
+PIEZO1,piezo2025,10.1016/j.bbrep.2026.102480,benchmark,PIEZO,61,0.90,AUC or accuracy,4,0,4,-11,compiled for manuscript Fig. 8

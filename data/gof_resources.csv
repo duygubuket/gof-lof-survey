@@ -1,0 +1,5 @@
+resource,bib_key,n_gof_variants,note
+ClinVar GoF subset,landrum2018clinvar,823,as reported by LoGoFunc (Stein et al. 2023)
+HGMD-derived (Bayrak),bayrak,1492,NLP-extracted from HGMD
+GoFCards validated,zhao,3161,manually curated core
+GoFCards full (predicted),zhao,3600000,mostly algorithmically predicted
